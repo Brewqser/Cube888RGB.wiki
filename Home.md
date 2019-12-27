@@ -1,1 +1,6 @@
-Welcome to the Cube888RGB wiki!
+# Introduction
+This wiki is created as user manual for PL9283 library from Cube888RGB repo. It contains a description of the functions and examples of their usage. Also a "project" of the wall made to pressent the possibilities of this library was presented here.
+
+# Table of Contents
+
+
