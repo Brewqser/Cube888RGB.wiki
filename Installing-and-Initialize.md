@@ -13,8 +13,10 @@ You can find this packages using [this](http://www.keil.com/dd2/Pack/) website.
 ### Then you can create new project
 1. Click File->New uVision Project...
 2. Choose location.
-3. In Select Device for Target choose board you are using (in my case i choose NXP->KLxx Series->KL4x->MKL46Z256xxx4)
+3. In Select Device for Target choose board you are using (in my case i choose NXP->KLxx Series->KL4x->MKL46Z256xxx4).
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/Select_Device.png)
 4. In Manage Run-Time Environment Select CMSIS->Core and Device->Startup.
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/Manage%20RTE.png)
 5. Change "Target 1" name to something more appropriate (e.g. "Leds")
 6. Change "Source Group 1" name to "src".
 7. In src create .c file named main and write in it code below then compile project.
