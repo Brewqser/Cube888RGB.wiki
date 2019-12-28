@@ -37,7 +37,26 @@ See that on the end of text there are 2-3 spaces. It healps create some delay be
 
 Finally you can send parts of that tape to LEDs with choosen color.
 ````
-showTape(10,0x0000ff);
+showTape(1,10,0x0000ff);
 ````
 
 # Adding new letters/symbols
+
+After while i want to change text "I love ELE" to "I :heart: ELE".
+
+So hot to add new letter/symbol? In this example heart.
+
+Let`s start:
+1. Letter/Symbol must be 8x5.
+2. Split the matrix into columns.
+3. Columns to 8 bit numbers.
+````
+In the moust letf column is 0b00011000 then 0b00111100, 0b00011110, 0b00111100, 0b00011000.
+Decimal : 24, 60, 30, 60, 24.
+````
+3. Add one to "numLetters" definition.
+4. In function "initLetters" add another letter definition.
+
+5. In "chartoletter" function add if statement that links unused char character to new letter.
+6. Done
+
