@@ -1,6 +1,20 @@
 # Global variables
 
+In Pl9823.h file there is section called "control variables". As it name says this part of code contains variables that can be change depends on program that you work on.
+````
+#define Xsize 1 // number of walls
+#define Ysize 8 // height of a single wall
+#define Zsize 8 // single wall length
+#define numLetters 64 // number of all letters
+#define tapeLength 10 // length of letters tape (how many letters)
+
+static int pinTable[Xsize] = {0}; // table that conteins pin numbers for walls 
+````
+Names and coments are self explanatory.
+
 # Initialization
+
+This library only needs to initialize pins that will be used as output. You mast remaber that **all out pins must be on one port** (e,g portB or portE). Any other initializations depends on specific project.
 
 # Show Function
 
