@@ -48,6 +48,9 @@ So hot to add new letter/symbol? In this example heart.
 
 Let`s start:
 1. Letter/Symbol must be 8x5.
+
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/8x5%20letter.PNG)
+
 2. Split the matrix into columns.
 3. Columns to 8 bit numbers.
 ````
@@ -55,8 +58,18 @@ In the moust letf column is 0b00011000 then 0b00111100, 0b00011110, 0b00111100, 
 Decimal : 24, 60, 30, 60, 24.
 ````
 3. Add one to "numLetters" definition.
+
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/numLetters%20definition.PNG)
+
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/numLetters%20definition1.PNG)
+
 4. In function "initLetters" add another letter definition.
 
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/initLetter.PNG)
+
 5. In "chartoletter" function add if statement that links unused char character to new letter.
+
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/chartoletter.PNG)
+
 6. Done
 
