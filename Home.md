@@ -4,5 +4,5 @@ This wiki is created as user manual for PL9283 library from Cube888RGB repo. It 
 # Table of Contents
 * [Installing and Initialize](https://github.com/Brewqser/Cube888RGB/wiki/Installing-and-Initialize)
 * [Main Features](https://github.com/Brewqser/Cube888RGB/wiki/Main-Features)
-
+* [Letters, Text and Symbols](https://github.com/Brewqser/Cube888RGB/wiki/Letters,-Text-and-Symbols)
 
