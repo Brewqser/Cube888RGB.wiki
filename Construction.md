@@ -7,3 +7,8 @@ From the fact that the LEDs can be connected in series, the cube has been divide
 This diagram shows connections for one wall.
 
 ![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/Cicruit%20diagram.PNG)
+
+# Realization
+One wall realization.
+
+![](https://github.com/Brewqser/Cube888RGB/blob/master/images%20for%20wiki/realization.jpg)
