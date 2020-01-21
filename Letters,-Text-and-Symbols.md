@@ -35,10 +35,30 @@ makeTape("I love ELE  ");
 ````
 See that on the end of text there are 2-3 spaces. It healps create some delay between cycled text.
 
-Finally you can send parts of that tape to LEDs with choosen color.
+# Display
+Liblary allows you to show created tape in 2 ways. One of them sets one color to all letters the other one needs table with preseted colors but allows user to set a separate color for each letter
+
+You can send parts of that tape to LEDs with choosen color. 
+
+## Monochrome version
 ````
 showTape(1,10,0x0000ff);
 ````
+
+## Colored version
+````
+int textColorsTable[9];
+
+textColorsTable[0] = 0x0000ff;
+textColorsTable[2] = 0xff0000; 
+textColorsTable[4] = 0x00ff00; 
+textColorsTable[5] = 0x00ffff; 
+textColorsTable[6] = 0xff00ff; 
+
+showTapeColored(1,5,textColorsTable);
+````
+
+When you use colored version and you dont set color for specific letter it will be "black".
 
 # Adding new letters/symbols
 
